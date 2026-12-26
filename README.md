@@ -1,6 +1,6 @@
 # NEURO-CORE | WAVEFORM ANALYTICS ⚡
 
-A futuristic real-time **EEG Brainwave Analysis Dashboard** built with Flask, MNE-Python, and SciPy. Visualizes neural oscillations (Delta, Theta, Alpha, Beta, Gamma) with stunning cyberpunk aesthetics.
+A prototype of futuristic real-time **EEG Brainwave Analysis Dashboard** built with Flask, MNE-Python, and SciPy. Visualizes neural oscillations (Delta, Theta, Alpha, Beta, Gamma) with stunning cyberpunk aesthetics.
  
 ---
 
@@ -32,7 +32,7 @@ git clone https://github.com/yourusername/neuro-core.git
 cd neuro-core
 
 Create Virtual Environment
-Bashpython -m venv venv
+Bash python -m venv venv
 # Windows
 venv\Scripts\activate
 # macOS / Linux
