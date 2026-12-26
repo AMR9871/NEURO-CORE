@@ -96,9 +96,3 @@ Multiple file comparison
 📜 License
 MIT License - feel free to use for research or personal projects.
 
-🤝 Contributing
-Pull requests are welcome! Especially for:
-
-New visualization styles
-Support for other EEG formats (EDF, BDF, etc.)
-Performance optimizations
